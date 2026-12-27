@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Crypto/03 - Crypto/04  - b00tl3gRSA3.md",
+                "file": "Examenes/Examen 1/WEB/07 - Java Code Analysis!?!.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "04  - b00tl3gRSA3"
+              "title": "07 - Java Code Analysis!?!"
             }
           }
         ]
@@ -53,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "jwt",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -74,7 +74,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -155,6 +156,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "bases:Create new base": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -163,13 +165,27 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "1f53e40dfa463cf3",
+  "active": "a7c71c6eeefa89b4",
   "lastOpenFiles": [
+    "WEB/03 - WEB/03 - JaWT Scratchpad.md",
+    "Examenes/Examen 1/WEB/04 - n0s4n1ty 1.md",
+    "Tareas/Tarea 2 - WEB/04 - Local Authority.md",
+    "WEB/04 - WEB/03 - Trickster.md",
+    "Crypto/03 - Crypto/02 - Mind your Ps and Qs.md",
+    "WEB/03 - WEB/01- Irish-Name-Repo 1.md",
+    "General Skills/01 - General Skills/01 - Lets Warm Up.md",
+    "WEB/02 - WEB/01 - GET aHEAD.md",
+    "Crypto/03 - Crypto/01 - Mini RSA.md",
+    "Forensics/02 - Forensics/01 - m00nwalk.md",
+    "Forensics/03 - Forensics/03 - Matryoshka doll.md",
+    "Forensics/03 - Forensics/02 - Webnet1.md",
+    "Tareas/Tarea 3 - Forensics/01 - information.md",
+    "Forensics/01 - Forensics/01 - Glory of the Garden.md",
+    "WEB/04 - WEB/04 - Most Cookies.md",
+    "WEB/04 - WEB/02 - SOAP.md",
+    "Crypto/03 - Crypto/04  - b00tl3gRSA3.md",
     "Crypto/03 - Crypto",
     "Crypto/03 - Crypto/03 - b00tl3gRSA2.md",
-    "Crypto/03 - Crypto/02 - Mind your Ps and Qs.md",
-    "Crypto/03 - Crypto/01 - Mini RSA.md",
-    "Crypto/03 - Crypto/04  - b00tl3gRSA3.md",
     "Crypto/02 - Crypto/01 - rsa-pop-quiz.md",
     "Crypto/02 - Crypto",
     "Crypto/01 - Crypto/08 - interencdec.md",
@@ -180,26 +196,12 @@
     "Crypto/01 - Crypto/05 - la cifra de.md",
     "Crypto/01 - Crypto/04 - Easy 1.md",
     "Crypto/01 - Crypto/03 - caesar.md",
-    "Crypto/01 - Crypto/02  - 13.md",
-    "Crypto/01 - Crypto/01 - The Numbers.md",
     "Crypto",
-    "Tareas/Tarea 3 - Forensics/10 - flags are stepic.md",
-    "Tareas/Tarea 3 - Forensics/06 - CanYouSee.md",
     "Tareas/Tarea 3 - Forensics",
-    "Tareas/Tarea 3 - Forensics/09 - Ph4nt0m 1ntrud3r.md",
-    "Tareas/Tarea 3 - Forensics/08 - RED.md",
-    "Tareas/Tarea 3 - Forensics/07 - Secret of the Polyglot.md",
-    "Tareas/Tarea 3 - Forensics/05 - Scan Surprise.md",
-    "Forensics/04 - Forensics/02 - Disk, disk, sleuth!.md",
-    "Tareas/Tarea 3 - Forensics/04 - hideme.md",
-    "Tareas/Tarea 3 - Forensics/03 - Redaction gone wrong.md",
-    "Tareas/Tarea 3 - Forensics/02 - St3g0.md",
-    "Tareas/Tarea 3 - Forensics/01 - information.md",
     "Forensics/04 - Forensics",
     "Forensics/03 - Forensics",
     "Forensics/02 - Forensics",
     "Examenes/Examen 1/General Skills",
-    "Examenes/Examen 1/WEB",
-    "Examenes/Examen 1"
+    "Examenes/Examen 1/WEB"
   ]
 }
